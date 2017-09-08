@@ -24,3 +24,9 @@ Finally:
 ```
 create() - Convert to ItemStack
 ```
+
+Example:
+```
+new ItemBuilder("MHF_Question").name("Help").coloredLore("&aHelp for commands and more", "&bLine 2").amount(2).create();
+```
+
