@@ -23,4 +23,6 @@ public class ExampleMenu extends IconMenu {
 }
 ```
 
+Then open this menu using `new ExampleMenu(Player).open();`
+
 Check out the wiki for ItemBuilder as well!
