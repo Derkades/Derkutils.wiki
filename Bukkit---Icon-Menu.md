@@ -1,7 +1,7 @@
 ```
 public class ExampleMenu extends IconMenu {
 
-	public MainMenu(JavaPlugin plugin, Player player) {
+	public ExampleMenu (JavaPlugin plugin, Player player) {
 		super(plugin, "Example menu", 9, player);
 
 		this.setSize(18); //Modify size afterwards if you want to.
@@ -12,7 +12,7 @@ public class ExampleMenu extends IconMenu {
 
 	@Override
 	public boolean onOptionClick(OptionClickEvent event) {
-		String name = event.getName().toLowerCase();
+		String name = event.getName();
 		Player player = event.getPlayer());
 		int position = event.getPosition();
 
