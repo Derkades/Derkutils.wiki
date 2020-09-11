@@ -25,3 +25,6 @@ message:
 | obfuscated | boolean
 | insert / chat_append | string
 
+## Developers
+Use the API in your own plugin: https://github.com/Derkades/Derkutils/blob/master/src/xyz/derkades/derkutils/bukkit/Chat.java
+
