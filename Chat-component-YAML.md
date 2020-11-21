@@ -21,6 +21,7 @@ message:
 | run_command | command (string)
 | suggest_command | command (string)
 | color | [chatcolor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html) (string)
+| hex_color | 1.16+ hex color (no #)
 | bold | boolean
 | underlined | boolean
 | italic | boolean
