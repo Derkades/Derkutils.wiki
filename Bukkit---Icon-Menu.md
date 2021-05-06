@@ -1,13 +1,11 @@
-```
+```java
 public class ExampleMenu extends IconMenu {
 
 	public ExampleMenu (JavaPlugin plugin, Player player) {
-		super(plugin, "Example menu", 9, player);
-
-		this.setSize(18); //Modify size afterwards if you want to.
+		super(plugin, "Example menu", 3, player);
 		
-		items.put(0, new ItemBuilder(Material.STONE).coloredName("&cA stone block").create());
-		items.put(3, new ItemBuilder("MHF_Question").name("Help").lore("Help for commands and more").create());
+		this.addItem(0, new ItemBuilder(Material.STONE).coloredName("&cA stone block").create());
+		this.addItem(3, new ItemBuilder("MHF_Question").name("Help").lore("Help for commands and more").create());
 	}
 
 	@Override
@@ -18,6 +16,13 @@ public class ExampleMenu extends IconMenu {
 
 		return false; // Leave the menu open when item is clicked
 		return true; // Close the menu
+	}
+
+	@Override
+	public void onClose(MenuCloseEvent event) {
+		event.getReason();
+		event.getOfflinePlayer();
+		event.getPlayer(); // warning: fails when close event is called because the player quit!
 	}
 
 }
