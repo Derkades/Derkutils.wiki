@@ -1,6 +1,4 @@
-DEPRECATED
-
-You should use adventure minimessage instead: https://docs.adventure.kyori.net/minimessage.html
+You may want to use adventure minimessage instead: https://docs.adventure.kyori.net/minimessage.html
 
 ## Example
 
