@@ -1,3 +1,7 @@
+DEPRECATED
+
+You should use adventure minimessage instead: https://docs.adventure.kyori.net/minimessage.html
+
 ## Example
 
 ```yaml
