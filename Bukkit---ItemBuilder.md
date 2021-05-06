@@ -19,6 +19,7 @@ leatherArmorColor(Color) - Change color for leather armor. This will only work i
 enchant(Enchantment, int) - Enchant item with specified level
 unsafeEnchant(Enchantment, int) - Enchant the item with a custom enchantment or anything else that will not work with the above method.
 material(Material) or type(Material) - Change item type
+and many more!
 ```
 Finally:
 ```
